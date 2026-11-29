@@ -22,11 +22,11 @@ The `huff` Python library is designed for performing market area analyses with t
 - [Methodological handbook](https://geowieland.github.io/huff_official/)  
 - [Medium article](https://medium.com/@geowieland/oldie-but-goodie-market-area-models-and-retail-location-analysis-in-python-9f6609355585?source=friends_link&sk=a0314d63cee214cda92aa8fd13d92b64)  
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
-- Kapitza J, Wieland T, Metzler M (2026) Modeling hospital catchment areas in pediatric oncology using an empirically parameterized extended Huff model. *International Journal of Health Geographics*. [10.1186/s12942-026-00478-2](https://doi.org/10.1186/s12942-026-00478-2)
+- Kapitza J, Wieland T, Metzler M (2026) Modeling hospital catchment areas in pediatric oncology using an empirically parameterized extended Huff model. *International Journal of Health Geographics* 25, 35. [10.1186/s12942-026-00478-2](https://doi.org/10.1186/s12942-026-00478-2)
 
 
 
@@ -40,11 +40,14 @@ The `diffindiff` Python library is designed for performing Difference-in-Differe
 - [PyPI](https://pypi.org/project/diffindiff/)   
 - [Zenodo](https://doi.org/10.5281/zenodo.18656820)  
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
-- Wieland T (2026) Assessing the impact of tourist attractions through the integration of causal inference and demand-side economic analysis: A case study of the Sensoria experience museum in Holzminden, Germany. *arXiv* preprint. [10.48550/arXiv.2605.21464](https://doi.org/10.48550/arXiv.2605.21464)
+- Wieland T (2026) Assessing the impact of tourist attractions through the integration of causal inference and demand-side economic analysis: A case study of the Sensoria experience museum in Holzminden, Germany. *arXiv* preprint 2605.21464. [10.48550/arXiv.2605.21464](https://doi.org/10.48550/arXiv.2605.21464)
+
+
+---
 
 
 <br>
@@ -69,11 +72,14 @@ Within epidemic outbreaks, infections grow and decline differently between regio
 - [Methodological handbook](https://geowieland.github.io/swash_official/)  
 - [Reference manual (CRAN)](https://cran.r-project.org/web/packages/swash/refman/swash.html)
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
-*Coming soon*
+- Wieland T (2020) Flatten the Curve! Modeling SARS-CoV-2/COVID-19 Growth in Germany at the County Level. *REGION* 7(2), 43–83. [10.18335/region.v7i2.324](https://doi.org/10.18335/region.v7i2.324)
+- Wieland T (2020) A phenomenological approach to assessing the effectiveness of COVID-19 related nonpharmaceutical interventions in Germany. *Safety Science* 131, 104924. [10.1016/j.ssci.2020.104924](https://doi.org/10.1016/j.ssci.2020.104924)
+- Wieland T (2022) Spatial patterns of excess mortality in the first year of the COVID-19 pandemic in Germany. *European Journal of Geography*, 13(4), 18–33. [10.48088/ejg.t.wie.13.4.018.033](https://doi.org/10.48088/ejg.t.wie.13.4.018.033)
+- Wieland T (2025) Assessing the effectiveness of non-pharmaceutical interventions in the SARS-CoV-2 pandemic: Results of a natural experiment regarding Baden-Württemberg (Germany) and Switzerland in the second infection wave. *Journal of Public Health: From Theory to Practice*, 33(11), 2497–2511. [10.1007/s10389-024-02218-x](https://doi.org/10.1007/s10389-024-02218-x)
 
 
 
@@ -101,11 +107,11 @@ not publicly available
 
 - [previous CRAN page](https://cran.r-project.org/package=MCI2)
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
-*Coming soon*
+- Wieland T (2023) Spatial shopping behavior during the Corona pandemic: insights from a micro-econometric store choice model for consumer electronics and furniture retailing in Germany. *Journal of Geographical Systems* 25, 291–326 (2023). [10.1007/s10109-023-00408-x](https://doi.org/10.1007/s10109-023-00408-x)
 
 
 
@@ -122,11 +128,21 @@ The `REAT` package is a collection of models and analysis methods used in region
 - [Software paper](https://doi.org/10.18335/region.v6i3.267)  
 - [Reference manual (CRAN)](https://cran.r-project.org/web/packages/REAT/refman/REAT.html)
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
-- Wieland T (2022) 50 Jahre Südtiroler Autonomie: Regionalökonomische Entwicklung einer "ländlichen" Boomregion. *Geographische Rundschau* 74(1-2), 46-51. https://www.westermann.de/anlage/4642908/50-Jahre-Suedtiroler-Autonomie-Regionaloekonomische-Entwicklung-einer-laendlichen-Boomregion.
+- Bezak N, Mikoš M, Borrelli P, Liakos L, Panagos P (2021) An in-depth statistical analysis of the rainstorms erosivity in Europe. *CATENA* 206, 105577.
+[10.1016/j.catena.2021.105577](https://doi.org/10.1016/j.catena.2021.105577)
+- de Bromhead A, Kenny S (2026) Irish regional GDP since independence. *Economic History Review*, 79, 1175–1209. [10.1111/ehr.70054](https://doi.org/10.1111/ehr.70054) 
+- Dubovik M, Dmitriev S, Aitkazina M (2025) The Impact of Gross Regional Product Per Capita on the Processes of Convergence between Different Regions of the Country. *Qubahan Academic Journal* 4(4), 443-445. [10.48161/qaj.v4n4a931](https://doi.org/10.48161/qaj.v4n4a931)
+- Escaith H (2025) *Probabilistic Shift-Share Analysis of World Industrial Patterns, 1995-2019*. MPRA Paper 125215, University Library of Munich, Germany. [125215](https://ideas.repec.org/p/pra/mprapa/125215.html)
+- Hwang B, Ko C, Im D, Kang W (2025) Network-based assessment of urban forest and green space accessibility in six major cities: London, New York, Paris, Tokyo, Seoul, and Beijing. *Urban Forestry & Urban Greening* 107, 128781. [10.1016/j.ufug.2025.128781](https://doi.org/10.1016/j.ufug.2025.128781)
+- Lehtonen O, Makkonen T, Vihinen H, Hirvonen T, Rautiainen S, Voutilainen O (2025) Mapping rural-urban differences in state expenditures with geospatial methods – explorative spatial data analysis from Finland. *Journal of Rural Studies* 120, 103881. [10.1016/j.jrurstud.2025.103881](https://doi.org/10.1016/j.jrurstud.2025.103881)
+- Sánchez-Becerril O, Villanueva-Poot RR, Palomo LE, Charles A, Cisneros-Montemayor AM, Cuevas-Jiménez A (2026) Social equity and economic distribution in community-based conservation strategies: the case of Fishing Refuge Zone in Mexico. *Frontiers in Marine Science* 13, 1773625. [10.3389/fmars.2026.1773625](https://doi.org/10.3389/fmars.2026.1773625)
+- Santos-Marquez F, Gunawan AB, Mendez C (2022) Regional income disparities, distributional convergence, and spatial effects: evidence from Indonesian regions 2010–2017. *GeoJournal* 87, 2373–2391. [10.1007/s10708-021-10377-7](https://doi.org/10.1007/s10708-021-10377-7)
+- Wieland T, Fuchs H (2018) Regionalökonomische Disparitäten im Spiegel von Raumtypisierungen: Ein Konzept zur Identifikation strukturell benachteiligter Gebiete in Südtirol (Italien). *Standort - Zeitschrift für Angewandte Geographie* 42(3), 152–163. [10.1007/s00548-018-0542-0](https://doi.org/10.1007/s00548-018-0542-0)
+- Wieland T (2022) 50 Jahre Südtiroler Autonomie: Regionalökonomische Entwicklung einer "ländlichen" Boomregion. *Geographische Rundschau* 74(1-2), 46-51. [4642908](https://www.westermann.de/anlage/4642908/50-Jahre-Suedtiroler-Autonomie-Regionaloekonomische-Entwicklung-einer-laendlichen-Boomregion)
 
 
 
@@ -143,13 +159,13 @@ Market area models are used to analyze and predict store choices and market area
 - [Software paper](https://doi.org/10.32614/RJ-2017-020)  
 - [Reference manual (CRAN)](https://cran.r-project.org/web/packages/MCI/refman/MCI.html)
 
-### Used in Research
+### Research Applications
 
 The list below includes selected publications using this package and may not be exhaustive.
 
 *Coming soon*
 
-
+---
 
 *Python logo: Python® and the Python logos are trademarks
 of the Python Software Foundation (PSF).

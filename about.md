@@ -49,11 +49,10 @@ During my active career as a scientist, these were my research focus areas:
   - Spatial analysis of epidemic spreads
   - Evaluation of the effectiveness of non-pharmaceutical interventions (NPI)
 
-- Some other topics
-  - Economic growth and disparities
-  - GIS-based analysis of the development of settlement areas and cultural landscapes
+- Regional economics
+  - Economic growth and disparities, especially in South Tyrol
+  - Methods of regional analysis
   - Economic impact of tourism and tourist attractions
-  - Analysis of residential real estate markets
 
 My publications are available via [ResearchGate](https://www.researchgate.net/profile/Thomas-Wieland-5) and [Google Scholar](https://scholar.google.com/citations?user=zaddjHsAAAAJ&hl=de). Information on past projects is available, in part, on my [former staff page at KIT](https://www.ifgg.kit.edu/mitarbeiter_wieland.php).
 
