@@ -47,7 +47,7 @@ During my active career as a scientist, these were my research focus areas:
 - Health geography
   - Spatial accessibility of health care locations
   - Spatial analysis of epidemic spreads
-  - Evaluation of the effectiveness of non-pharmaceutical interventions (NPI)
+  - Evaluation of the effectiveness of non-pharmaceutical interventions (NPI) in the context of COVID-19
 
 - Regional economics
   - Economic growth and disparities, especially in South Tyrol

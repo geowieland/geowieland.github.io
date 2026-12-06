@@ -111,6 +111,9 @@ not publicly available
 
 The list below includes selected publications using this package and may not be exhaustive.
 
+- Storozhenko D (2020)
+*Glimpse on a MCI/MCI2 packages - market area models for retail and service locations*. 
+IDS.works, May 23, 2020. [https://dbs700.netlify.app/post/marketing-research-and-spatial-planning-in-retail-with-r/](https://dbs700.netlify.app/post/marketing-research-and-spatial-planning-in-retail-with-r/)
 - Wieland T (2021) Identifying the Determinants of Store Choice in a Multi-Channel Environment: A Hurdle Model Approach. *Papers in Applied Geography* 7(4), 343-371. [10.1080/23754931.2021.1895875](https://doi.org/10.1080/23754931.2021.1895875)
 - Wieland T (2021) Spatial Shopping Behavior in a Multi-Channel Environment: A Discrete Choice Model Approach. *REGION* 8(2), 1–27. [10.18335/region.v8i2.361](https://doi.org/10.18335/region.v8i2.361)
 - Wieland T (2023) A Micro-Econometric Store Choice Model Incorporating Multi- and Omni-Channel Shopping: The Case of Furniture Retailing in Germany. *Geographical Analysis* 55(1), 3–30. [10.1111/gean.12308](https://doi.org/10.1111/gean.12308)
@@ -166,6 +169,9 @@ Market area models are used to analyze and predict store choices and market area
 
 The list below includes selected publications using this package and may not be exhaustive.
 
+- Storozhenko D (2020) *Glimpse on a MCI/MCI2 packages - market area models for retail and service locations*. 
+IDS.works, May 23, 2020. [https://dbs700.netlify.app/post/marketing-research-and-spatial-planning-in-retail-with-r/](https://dbs700.netlify.app/post/marketing-research-and-spatial-planning-in-retail-with-r/)
+- Wieland T (2017) Raum- und standortökonomische Optimierungsmodelle in Open-Source-Umgebungen – Implementation und Anwendungsmöglichkeiten im Kontext der Einzelhandels- und Versorgungsforschung. In: Schrenk M, Popovich V, Zeile P, Elisei P, Beyer C (eds) *REAL CORP 2017. PANTA RHEI - A World in Constant Motion*. Wien: CORP, p. 463-473. [http://programm.corp.at/cdrom2017/papers2017/CORP2017_98.pdf](http://programm.corp.at/cdrom2017/papers2017/CORP2017_98.pdf)
 - Wieland T (2018) Competitive locations of grocery stores in the local supply context - The case of the urban district Freiburg-Haslach. *European Journal of Geography* 9(3): 98-115. [https://www.eurogeojournal.eu/index.php/egj/article/view/41](https://www.eurogeojournal.eu/index.php/egj/article/view/41)
 - Wieland T (2018) A Hurdle Model Approach of Store Choice and Market Area Analysis in Grocery Retailing. *Papers in Applied Geography* 4(4), 370-389. [10.1080/23754931.2018.1519458](https://doi.org/10.1080/23754931.2018.1519458)
 - Young MA (2019) *Modelling railway station choice: can probabilistic catchments improve demand forecasts for new stations?* Thesis for the degree of Doctor of Philosophy. University of Southampton. [https://eprints.soton.ac.uk/id/eprint/430041/1/thesis_electronic_redacted_screen.pdf](https://eprints.soton.ac.uk/id/eprint/430041/1/thesis_electronic_redacted_screen.pdf)
